@@ -1,7 +1,7 @@
 {
-  "versionCode": 106,
-  "versionName": "1.1.6",
+  "versionCode": 107,
+  "versionName": "1.1.7",
   "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-adm-releases/main/TopAdm.apk",
-  "sha256": "c357f0fe3a1bf47c6e6dc3796b97778a3d2e96dcc37a247155fbf090b6efcdbd",
-  "notes": "Logo top TV e cores azuis"
+  "sha256": "9cda1a99691128b36f3e0951f965316d825cc3a8de20ed0737571f44a9f95a4d",
+  "notes": "Logo sem fundo na interface"
 }
