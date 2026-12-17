@@ -1,7 +1,7 @@
 {
-  "versionCode": 112,
-  "versionName": "1.1.12",
+  "versionCode": 113,
+  "versionName": "1.1.13",
   "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-adm-releases/main/TopAdm.apk",
-  "sha256": "cd9b63d85e0ba832dbffbccdc54224a6f14f6c0e2bf05b288323da11d376f51c",
-  "notes": "Nova aba DNS: lista de servidores para o app dos clientes, publicada online pelo Top Adm."
+  "sha256": "470bc86d0874e8a85ab18c7124f1965d4004bcead9d3f5713f6d11fd0336f4d5",
+  "notes": "Ao abrir um site, a barra de cima fica discreta e some quando você rola a página."
 }
