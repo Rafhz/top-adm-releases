@@ -1,7 +1,7 @@
 {
-  "versionCode": 111,
-  "versionName": "1.1.11",
+  "versionCode": 112,
+  "versionName": "1.1.12",
   "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-adm-releases/main/TopAdm.apk",
-  "sha256": "5c1aa316a1aff5d82633082194d184b126992688183b45dfa4ea3abcb03f2d33",
-  "notes": "Ícone com o azul mais suave"
+  "sha256": "cd9b63d85e0ba832dbffbccdc54224a6f14f6c0e2bf05b288323da11d376f51c",
+  "notes": "Nova aba DNS: lista de servidores para o app dos clientes, publicada online pelo Top Adm."
 }
