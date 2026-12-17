@@ -1,7 +1,7 @@
 {
-  "versionCode": 113,
-  "versionName": "1.1.13",
+  "versionCode": 114,
+  "versionName": "1.1.14",
   "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-adm-releases/main/TopAdm.apk",
-  "sha256": "470bc86d0874e8a85ab18c7124f1965d4004bcead9d3f5713f6d11fd0336f4d5",
-  "notes": "Ao abrir um site, a barra de cima fica discreta e some quando você rola a página."
+  "sha256": "36b1a44f50cb3d3181f542e23e1c5383e361c7310671ceed8e40bc37189feff1",
+  "notes": "Cada categoria com sua cor, logo de cada site e fundo escuro em grafite."
 }
