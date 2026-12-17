@@ -1,7 +1,7 @@
 {
-  "versionCode": 116,
-  "versionName": "1.1.16",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-adm-releases/0464de0d2f5a7454d01841a446bf39170b20af12/TopAdm.apk",
-  "sha256": "588ba07661e7e39bd691b2a45241a45abb1da93b038e9037a17ade131c821cba",
-  "notes": "Teste de DNS e clientes com aparelho, modelo, aplicativo, MAC e KEY, com busca."
+  "versionCode": 117,
+  "versionName": "1.1.17",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-adm-releases/e5c09ac0c17b3e23361f9a6a04c0832f1effd7f8/TopAdm.apk",
+  "sha256": "932f3bf3c55b3e87803b097ff430c3a95ab3c9e0571467edc2c471ad06085dc3",
+  "notes": "Visual novo: fundo azul-marinho com brilhos, cartões grandes, números em destaque, anéis de progresso e ícone em fundo escuro."
 }
