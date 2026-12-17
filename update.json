@@ -1,7 +1,7 @@
 {
-  "versionCode": 108,
-  "versionName": "1.1.8",
+  "versionCode": 109,
+  "versionName": "1.1.9",
   "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-adm-releases/main/TopAdm.apk",
-  "sha256": "5d0be42754c4dc82d1b5d2223a354e67f23b205e6a81efba2cf4580b0b34786f",
-  "notes": "Início sem a saudação"
+  "sha256": "1fd07499847be271dd6aaacebfc06bab6817545bf718faf259acf8c258d8eddb",
+  "notes": "Cores em preto, branco e azul"
 }
