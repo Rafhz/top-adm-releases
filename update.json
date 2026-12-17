@@ -1,7 +1,7 @@
 {
-  "versionCode": 117,
-  "versionName": "1.1.17",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-adm-releases/e5c09ac0c17b3e23361f9a6a04c0832f1effd7f8/TopAdm.apk",
-  "sha256": "932f3bf3c55b3e87803b097ff430c3a95ab3c9e0571467edc2c471ad06085dc3",
-  "notes": "Visual novo: fundo azul-marinho com brilhos, cartões grandes, números em destaque, anéis de progresso e ícone em fundo escuro."
+  "versionCode": 118,
+  "versionName": "1.1.18",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-adm-releases/55211e557be324633e4c2fb5a1e571aa650877c7/TopAdm.apk",
+  "sha256": "f4f179772897470fd0a0a1ea13bac9c7d43d356cce1d1183a3f0c9fd4875eddc",
+  "notes": "Alerta de DNS fora do ar: o app testa as DNS em segundo plano e avisa por notificação quando uma cai e quando volta. Ligue em Ajustes."
 }
