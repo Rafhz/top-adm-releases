@@ -1,7 +1,7 @@
 {
-  "versionCode": 119,
-  "versionName": "1.1.19",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-adm-releases/81407b1fbde9f7f7a5bf7a4732d08cb2054b4062/TopAdm.apk",
-  "sha256": "f209222a80aec59068dc83d65ecdd628811b2b7b8de24a4fc7d1be13def6d6fa",
-  "notes": "Animações, efeito vidro, brilho nas categorias, abertura animada, deslizar para copiar/editar/apagar, busca em tudo, botão de adicionar rápido e colar para preencher MAC e KEY."
+  "versionCode": 124,
+  "versionName": "1.1.24",
+  "sha256": "01db8655c7ff521a63afd6ac8caa13f1a34f528dad674d8a9fb46c957021b4ea",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-adm-releases/main/TopAdm-v1.1.24.apk",
+  "notes": "Gerencie as DNS e autorize aparelhos na própria aba DNS. As alterações chegam ao Top TV na próxima abertura."
 }
