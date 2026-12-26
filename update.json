@@ -1,7 +1,7 @@
 {
-  "versionCode": 131,
-  "versionName": "1.1.30",
-  "sha256": "a29609242bfaaafab52a2e08a26db2849321a6edcbe3c7f57ff6d8f26c03b39d",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-adm-releases/main/TopAdm-v1.1.30.apk",
-  "notes": "Na aba Top TV, gerencie DNS, corrija a classificação de filmes e séries e defina a prioridade das fontes de informação e do guia de TV."
+  "versionCode": 132,
+  "versionName": "1.1.31",
+  "sha256": "b3cf4ffad25c12eff998e41be59edbd877488df8e7d8a506d1023841132d2b8e",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-adm-releases/main/TopAdm-v1.1.31.apk",
+  "notes": "O catálogo do Top TV oficial agora sincroniza neste celular. Em Classificação indicativa, veja quantos filmes e séries ainda estão sem faixa e faça as correções."
 }
