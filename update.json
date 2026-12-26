@@ -1,7 +1,7 @@
 {
-  "versionCode": 125,
-  "versionName": "1.1.25",
-  "sha256": "b84978c1374dc0ee39e3bfcb8047d2d98c34adfe14717caddd36b0e7b9f4c201",
-  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-adm-releases/main/TopAdm-v1.1.25.apk",
-  "notes": "Adicione, edite e exclua DNS. O cliente entra com usuário e senha, sem liberação de aparelho."
+  "versionCode": 131,
+  "versionName": "1.1.30",
+  "sha256": "a29609242bfaaafab52a2e08a26db2849321a6edcbe3c7f57ff6d8f26c03b39d",
+  "apkUrl": "https://raw.githubusercontent.com/Rafhz/top-adm-releases/main/TopAdm-v1.1.30.apk",
+  "notes": "Na aba Top TV, gerencie DNS, corrija a classificação de filmes e séries e defina a prioridade das fontes de informação e do guia de TV."
 }
